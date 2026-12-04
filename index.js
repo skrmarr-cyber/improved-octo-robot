@@ -6,6 +6,8 @@ const path = require('node:path');
 const routes = new Map([
   ['/', ['public/index.html', 'text/html; charset=utf-8']],
   ['/css/main.css', ['public/css/main.css', 'text/css; charset=utf-8']],
+  ['/workspace-model.js', ['public/workspace-model.js', 'text/javascript; charset=utf-8']],
+  ['/personal.js', ['public/personal.js', 'text/javascript; charset=utf-8']],
   ['/app.js', ['public/app.js', 'text/javascript; charset=utf-8']],
   ['/logo.svg', ['public/logo.svg', 'image/svg+xml']],
   ...['video','music','coding','productivity'].map(c =>

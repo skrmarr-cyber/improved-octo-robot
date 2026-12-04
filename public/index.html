@@ -7,6 +7,8 @@
 <title>AI Workspace — Create. Build. Repeat.</title>
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/css/main.css">
+<script src="/workspace-model.js" defer></script>
+<script src="/personal.js" defer></script>
 <script src="/app.js" defer></script>
 </head>
 <body>
@@ -14,13 +16,20 @@
 <header class="top"><div class="brand"><img src="/logo.svg" width="46" height="46" alt=""><div><strong>AI Workspace</strong><span>CREATE. BUILD. REPEAT.</span></div></div><span class="local">LOCAL-FIRST TOOLKIT</span></header>
 <main>
 <section class="hero"><p class="eyebrow">YOUR CREATIVE COMMAND CENTRE</p><h1>Make your next idea happen.</h1><p>One place for your reusable prompts, from cinematic scenes and original songs to code reviews and daily workflows.</p><div class="stats"><div><strong id="total">—</strong><span>Reusable prompts</span></div><div><strong>4</strong><span>Workflow categories</span></div><div><strong id="saved-count">0</strong><span>Favourites</span></div></div></section>
+<nav class="quick-nav" aria-label="Workspace sections"><a href="#library">Prompt library</a><a href="#projects">Projects</a><a href="#characters">Characters</a><a href="#backups">Backups</a></nav>
 <section id="library" aria-labelledby="library-title"><div class="section-head"><div><p class="eyebrow">THE LIBRARY</p><h2 id="library-title">Find your next prompt</h2></div><button type="button" id="favourites" aria-pressed="false">☆ Favourites</button></div>
+<div class="actions"><button type="button" id="add-prompts">+ New prompt</button><span><strong id="custom-count">0</strong> personal prompts</span></div>
 <label class="search-label" for="search">Search prompts</label><input type="search" id="search" placeholder="Try: character, Suno, debugging, report…" autocomplete="off">
 <div class="filters" aria-label="Filter by category" id="filters"><button type="button" data-category="all" aria-pressed="true">All</button><button type="button" data-category="video" aria-pressed="false">Video</button><button type="button" data-category="music" aria-pressed="false">Music</button><button type="button" data-category="coding" aria-pressed="false">Coding</button><button type="button" data-category="productivity" aria-pressed="false">Productivity</button></div>
 <p id="results" role="status" aria-live="polite">Loading prompts…</p><div id="cards" class="cards"></div>
 <noscript><p>Enable JavaScript to search and copy prompts. The JSON libraries are also available in the repository's data directory.</p></noscript>
 </section>
-<aside class="privacy"><strong>Keep it safe.</strong> This workspace is a public-source toolkit. Replace placeholders in your chosen AI tool; never enter credentials, private client details or sensitive records here. Favourites are stored only in this browser.</aside>
+<section class="personal-section" id="projects" aria-labelledby="projects-title"><div class="section-head"><div><p class="eyebrow">YOUR PROJECTS · <span id="projects-count">0</span></p><h2 id="projects-title">Project tracker</h2></div><button type="button" id="add-projects">+ New project</button></div><div class="cards" id="projects-cards"></div></section>
+<section class="personal-section" id="characters" aria-labelledby="characters-title"><div class="section-head"><div><p class="eyebrow">CHARACTER PROFILES · <span id="characters-count">0</span></p><h2 id="characters-title">Character bible</h2></div><button type="button" id="add-characters">+ New character</button></div><div class="cards" id="characters-cards"></div></section>
+<section class="personal-section" id="backups" aria-labelledby="backup-title"><h2 id="backup-title">Workspace backups</h2><p>Export personal prompts, projects and characters to a JSON file. Importing replaces those three lists after confirmation. Starter prompts and favourites are separate.</p><div class="backup-actions"><button type="button" id="export-workspace">Export JSON</button><label class="field">Restore JSON backup<input id="import-workspace" type="file" accept=".json,application/json"></label></div></section>
+<p id="personal-message" role="status" aria-live="polite"></p>
+<dialog id="editor" aria-labelledby="editor-title"><h2 id="editor-title">Editor</h2><form id="editor-form"><div id="editor-fields"></div><p id="editor-error" role="alert"></p><div class="actions"><button type="button" id="cancel-edit">Cancel</button><button type="submit" class="copy">Save</button></div></form></dialog>
+<aside class="privacy"><strong>Keep it safe.</strong> This workspace is a public-source toolkit. Replace placeholders in your chosen AI tool; never enter credentials, private client details or sensitive records here. Personal records and favourites are stored in this browser, without encryption or sync. Keep backups safe; never enter sensitive records.</aside>
 </main>
 <footer>AI Workspace · Original starter prompts · No API keys or external services required.</footer>
 </body></html>

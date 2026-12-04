@@ -14,4 +14,6 @@ jobs:
           node-version: '22'
       - run: npm ci
       - run: node --check public/app.js
+      - run: node --check public/personal.js
+      - run: node --check public/workspace-model.js
       - run: npm test

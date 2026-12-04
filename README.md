@@ -20,8 +20,16 @@ Open http://127.0.0.1:3000. For GitHub Codespaces run `HOST=0.0.0.0 npm start`, 
 
 Edit the JSON files to add prompts. Each record needs a globally unique slug ID, title, matching category, tool, array of tags and prompt. Braced words are placeholders to replace in your chosen AI tool. The dashboard does not generate media or execute prompts.
 
+## Personal workspace
+- Create, edit and delete your own prompts, or duplicate any starter prompt without changing the original.
+- Track projects with a category, status, next action and notes.
+- Save character profiles with fixed appearance and continuity notes.
+- Export personal records as versioned JSON; import validates the file and asks before replacing personal records. Favourites and starter prompts are not part of the backup. Export before switching devices or clearing site data.
+
+All personal records remain in browser localStorage and are not encrypted or synced. The server still accepts only read requests. Avoid sensitive material; backups are plaintext.
+
 ## Security and privacy
-This repository is public. Do not commit secrets, personal details, client notes, health information or private uploads. Favourites are IDs stored in localStorage on this browser, not synced. No analytics, remote fonts or third-party scripts. See [SECURITY.md](SECURITY.md). For sensitive workflows use a separate approved private system.
+This repository is public. Do not commit secrets, personal details, client notes, health information or private uploads. Favourites and personal records are stored in localStorage on this browser, not synced. No analytics, remote fonts or third-party scripts. See [SECURITY.md](SECURITY.md). For sensitive workflows use a separate approved private system.
 
 ## Development
 `npm run dev` reloads the server on changes. `npm test` checks prompt schema, server routes and security headers. CI runs these checks on pushes and pull requests. See [ATTRIBUTIONS.md](ATTRIBUTIONS.md) and [LICENSE](LICENSE). The original demo remains in main/history until a merge is chosen.
