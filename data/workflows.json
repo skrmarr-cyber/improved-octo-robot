@@ -1,0 +1,128 @@
+[
+  {
+    "id": "template-music-video",
+    "title": "Original music video",
+    "category": "video",
+    "steps": [
+      {
+        "title": "Prepare song brief",
+        "tool": "ChatGPT",
+        "instructions": "Identify lyrics, audio timing and visual tone.",
+        "promptId": "music-storyboard",
+        "done": false
+      },
+      {
+        "title": "Create visual continuity",
+        "tool": "Midjourney",
+        "instructions": "Build original character references and wardrobe notes.",
+        "promptId": "character-bible",
+        "done": false
+      },
+      {
+        "title": "Generate motion shots",
+        "tool": "InVideo / video model",
+        "instructions": "Render shots using the approved storyboard.",
+        "promptId": "motion",
+        "done": false
+      },
+      {
+        "title": "Assemble and review",
+        "tool": "CapCut",
+        "instructions": "Sync the authorised audio, check continuity and export.",
+        "promptId": "quality-review",
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": "template-short",
+    "title": "Short-form video",
+    "category": "video",
+    "steps": [
+      {
+        "title": "Develop opening hook",
+        "tool": "ChatGPT",
+        "instructions": "Create a short hook, beats and ending.",
+        "promptId": "short-form",
+        "done": false
+      },
+      {
+        "title": "Prepare character",
+        "tool": "Midjourney",
+        "instructions": "Establish a consistent reference image.",
+        "promptId": "character-bible",
+        "done": false
+      },
+      {
+        "title": "Generate scene",
+        "tool": "Video model",
+        "instructions": "Keep movement and framing simple.",
+        "promptId": "scene-director",
+        "done": false
+      },
+      {
+        "title": "Edit and review",
+        "tool": "CapCut",
+        "instructions": "Check captions, crop, timing and audio rights.",
+        "promptId": "quality-review",
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": "template-song",
+    "title": "Original song production",
+    "category": "music",
+    "steps": [
+      {
+        "title": "Polish lyrics",
+        "tool": "ChatGPT",
+        "instructions": "Use your own lyrics or authorised text.",
+        "promptId": "lyric-polish",
+        "done": false
+      },
+      {
+        "title": "Define style",
+        "tool": "Suno",
+        "instructions": "Set genre, vocal direction and arrangement.",
+        "promptId": "suno-style",
+        "done": false
+      },
+      {
+        "title": "Review mix",
+        "tool": "Audacity",
+        "instructions": "Check levels and vocal intelligibility.",
+        "promptId": "audio-review",
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": "template-app",
+    "title": "Application feature delivery",
+    "category": "coding",
+    "steps": [
+      {
+        "title": "Define scope",
+        "tool": "ChatGPT",
+        "instructions": "Record requirements and acceptance criteria.",
+        "promptId": "app-brief",
+        "done": false
+      },
+      {
+        "title": "Implement feature",
+        "tool": "VS Code",
+        "instructions": "Make focused changes on a development branch.",
+        "promptId": "git",
+        "done": false
+      },
+      {
+        "title": "Review and test",
+        "tool": "GitHub",
+        "instructions": "Review changes and verify tests before merging.",
+        "promptId": "review",
+        "done": false
+      }
+    ]
+  }
+]

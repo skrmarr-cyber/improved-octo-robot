@@ -18,7 +18,7 @@ test('server serves only allowed routes and sends security headers',async t=>{
  const server=createServer(); await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',resolve);});
  t.after(()=>new Promise(resolve=>server.close(resolve)));
  const base='http://127.0.0.1:'+server.address().port;
- for(const url of ['/','/app.js','/workspace-model.js','/personal.js','/css/main.css','/logo.svg',...cats.map(c=>'/data/'+c+'.json')]){
+ for(const url of ['/','/app.js','/planner.js','/data/tools.json','/data/workflows.json','/workspace-model.js','/personal.js','/css/main.css','/logo.svg',...cats.map(c=>'/data/'+c+'.json')]){
   const r=await fetch(base+url);assert.equal(r.status,200);assert.equal(r.headers.get('x-content-type-options'),'nosniff');assert.match(r.headers.get('content-security-policy'),/frame-ancestors 'none'/);await r.text();
  }
  const head=await fetch(base+'/',{method:'HEAD'});assert.equal(head.status,200);assert.equal(await head.text(),'');

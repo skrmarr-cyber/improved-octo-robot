@@ -1,0 +1,98 @@
+[
+  {
+    "id": "tool-chatgpt",
+    "title": "ChatGPT",
+    "category": "productivity",
+    "url": "https://chatgpt.com/",
+    "notes": "Research, drafting, planning and prompt development.",
+    "cost": "verify"
+  },
+  {
+    "id": "tool-suno",
+    "title": "Suno",
+    "category": "music",
+    "url": "https://suno.com/",
+    "notes": "Music generation and song arrangement experiments.",
+    "cost": "verify"
+  },
+  {
+    "id": "tool-midjourney",
+    "title": "Midjourney",
+    "category": "video",
+    "url": "https://www.midjourney.com/",
+    "notes": "Visual concept and character reference development.",
+    "cost": "verify"
+  },
+  {
+    "id": "tool-invideo",
+    "title": "InVideo",
+    "category": "video",
+    "url": "https://invideo.io/",
+    "notes": "Video assembly and narration-led production.",
+    "cost": "verify"
+  },
+  {
+    "id": "tool-capcut",
+    "title": "CapCut",
+    "category": "video",
+    "url": "https://www.capcut.com/",
+    "notes": "Editing, captions and short-form production.",
+    "cost": "verify"
+  },
+  {
+    "id": "tool-runway",
+    "title": "Runway",
+    "category": "video",
+    "url": "https://runwayml.com/",
+    "notes": "Generative video and image-to-video experimentation.",
+    "cost": "verify"
+  },
+  {
+    "id": "tool-pika",
+    "title": "Pika",
+    "category": "video",
+    "url": "https://pika.art/",
+    "notes": "Short generative video and motion concepts.",
+    "cost": "verify"
+  },
+  {
+    "id": "tool-audacity",
+    "title": "Audacity",
+    "category": "music",
+    "url": "https://www.audacityteam.org/",
+    "notes": "Audio recording and waveform editing.",
+    "cost": "verify"
+  },
+  {
+    "id": "tool-github",
+    "title": "GitHub",
+    "category": "coding",
+    "url": "https://github.com/",
+    "notes": "Source control, collaboration and development workflows.",
+    "cost": "verify"
+  },
+  {
+    "id": "tool-vscode",
+    "title": "Visual Studio Code",
+    "category": "coding",
+    "url": "https://code.visualstudio.com/",
+    "notes": "Code editing and debugging.",
+    "cost": "verify"
+  },
+  {
+    "id": "tool-ollama",
+    "title": "Ollama",
+    "category": "coding",
+    "url": "https://ollama.com/",
+    "notes": "Local model experimentation; hardware requirements vary.",
+    "cost": "verify"
+  },
+  {
+    "id": "tool-canva",
+    "title": "Canva",
+    "category": "productivity",
+    "url": "https://www.canva.com/",
+    "notes": "Design assets and presentation or social content.",
+    "cost": "verify"
+  }
+]

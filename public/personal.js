@@ -12,10 +12,11 @@
  const fields={
   prompts:[['title','Title','text',120],['category','Category','category'],['tool','AI tool','text',120],['tags','Tags (comma separated)','text',800],['prompt','Prompt text','textarea',12000]],
   projects:[['title','Project name','text',120],['category','Category','category'],['status','Status','status'],['next','Next action','textarea',2000],['notes','Notes','textarea',8000]],
+  tools:[['title','Tool name','text',120],['category','Category','category'],['url','Official HTTPS website','text',1000],['cost','Cost label (your own assessment)','cost'],['notes','Notes','textarea',4000]],
   characters:[['title','Character name','text',120],['appearance','Appearance / reference description','textarea',8000],['continuity','Fixed traits, wardrobe and movement','textarea',8000]]
  };
- const options={category:['video','music','coding','productivity'],status:['idea','active','blocked','done']};
- const names={prompts:'prompt',projects:'project',characters:'character'};
+ const options={category:['video','music','coding','productivity'],status:['idea','active','blocked','done'],cost:['verify','free','freemium','paid','open-source']};
+ const names={prompts:'prompt',projects:'project',characters:'character',tools:'tool'};
  const node=(tag,text,cls)=>{const x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(cls)x.className=cls;return x;};
  const btn=(label,fn)=>{const b=node('button',label);b.type='button';b.addEventListener('click',fn);return b;};
  let editing=null;
@@ -60,18 +61,18 @@
  }
  for(const kind of Object.keys(fields))el('add-'+kind).addEventListener('click',()=>openEditor(kind));
  el('export-workspace').addEventListener('click',()=>{
-  const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=node('a');
+  const blob=new Blob([JSON.stringify(state)],{type:'application/json'}),url=URL.createObjectURL(blob),a=node('a');
   a.href=url;a.download='ai-workspace-backup-'+new Date().toISOString().slice(0,10)+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);notify('Backup download requested. Keep it somewhere safe.');
  });
  el('import-workspace').addEventListener('change',async e=>{
   const file=e.target.files?.[0];e.target.value='';if(!file)return;
   try{if(file.size>M.MAX_BYTES)throw Error('Backup exceeds 2 MB.');
    const next=M.parse(await file.text());
-   if(!confirm('Replace your personal workspace with '+next.prompts.length+' prompts, '+next.projects.length+' projects and '+next.characters.length+' characters? Export your current workspace first if needed.'))return;
-   if(commit(next))notify('Backup restored. Starter prompts and favourites are unchanged.');
+   if(!confirm('Replace your personal workspace with '+next.prompts.length+' prompts, '+next.projects.length+' projects and '+next.characters.length+' characters, '+next.tools.length+' tools and '+next.workflows.length+' workflows? Export your current workspace first if needed.'))return;
+   if(commit(next))notify('Backup restored. Starter records are unchanged.');
   }catch(err){notify('Import rejected: '+err.message);}
  });
- globalThis.PersonalWorkspace={prompts:()=>state.prompts.slice(),edit:p=>openEditor('prompts',p,!p.id.startsWith('local-')),remove:p=>del('prompts',p)};
+ globalThis.PersonalWorkspace={prompts:()=>state.prompts.slice(),edit:p=>openEditor('prompts',p,!p.id.startsWith('local-')),remove:p=>del('prompts',p),records:kind=>state[kind].slice(),save:(kind,record)=>{try{return commit(M.save(state,kind,record));}catch(e){notify(e.message);return false;}},delete:(kind,record)=>del(kind,record),editTool:p=>openEditor('tools',p,!p.id.startsWith('local-')),newId,notify};
  if(storageBlocked)notify('Existing browser storage could not be read. No personal changes will be saved until this is resolved.');
  refresh();
 })();

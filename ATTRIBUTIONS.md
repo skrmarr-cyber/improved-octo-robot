@@ -11,3 +11,5 @@
 | Tool names (Suno, Midjourney, CapCut, InVideo, ChatGPT, GitHub) | Respective providers | Descriptive references only; no affiliation implied. Check current tool terms for generated media, commercial rights and input permissions. |
 
 For new imports record author, source URL, exact licence/version, permitted uses, modifications and date checked. Do not relicense content without permission. Use original or authorised media and respect voice/image consent.
+
+Phase 3 directory descriptions and workflow templates are newly drafted. Provider names and website links are descriptive references; no logos, endorsements, pricing claims or third-party prompt collections are imported. Verify each provider's terms and output rights independently.

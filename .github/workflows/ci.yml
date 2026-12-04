@@ -16,4 +16,5 @@ jobs:
       - run: node --check public/app.js
       - run: node --check public/personal.js
       - run: node --check public/workspace-model.js
+      - run: node --check public/planner.js
       - run: npm test

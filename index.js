@@ -8,6 +8,9 @@ const routes = new Map([
   ['/css/main.css', ['public/css/main.css', 'text/css; charset=utf-8']],
   ['/workspace-model.js', ['public/workspace-model.js', 'text/javascript; charset=utf-8']],
   ['/personal.js', ['public/personal.js', 'text/javascript; charset=utf-8']],
+  ['/planner.js', ['public/planner.js', 'text/javascript; charset=utf-8']],
+  ['/data/tools.json', ['data/tools.json','application/json; charset=utf-8']],
+  ['/data/workflows.json', ['data/workflows.json','application/json; charset=utf-8']],
   ['/app.js', ['public/app.js', 'text/javascript; charset=utf-8']],
   ['/logo.svg', ['public/logo.svg', 'image/svg+xml']],
   ...['video','music','coding','productivity'].map(c =>

@@ -33,3 +33,10 @@ This repository is public. Do not commit secrets, personal details, client notes
 
 ## Development
 `npm run dev` reloads the server on changes. `npm test` checks prompt schema, server routes and security headers. CI runs these checks on pushes and pull requests. See [ATTRIBUTIONS.md](ATTRIBUTIONS.md) and [LICENSE](LICENSE). The original demo remains in main/history until a merge is chosen.
+
+## Tool directory and workflow builder
+The directory contains 12 descriptive starter entries in [data/tools.json](data/tools.json). Provider pricing and availability are not live-verified. Search by name or purpose, filter by category or cost, and duplicate or create tools with your own cost labels and HTTPS links.
+
+Four [starter workflows](data/workflows.json) cover music videos, short-form clips, original songs and application features. Duplicate a template or build a workflow with up to 50 ordered steps. Each step has a title, tool name, instructions and optional prompt reference. Mark steps complete, reset or duplicate checklists. These are manual production plans; no external service is called. Removing a linked personal prompt leaves a visible missing-reference indicator.
+
+Version 2 JSON backups include personal tools and workflows as well as the three earlier lists. Version 1 files migrate automatically with empty new lists. Import replaces all personal lists; export first if needed. Favourites remain separate. Existing browser data uses the same storage key.

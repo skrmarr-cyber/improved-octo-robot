@@ -11,6 +11,6 @@ test('project and character records roundtrip',()=>{
  assert.deepEqual(M.parse(JSON.stringify(s)),s);
 });
 test('reject invalid, oversized, duplicate and starter IDs',()=>{
- for(const input of [{...M.empty(),version:2},{...M.empty(),prompts:[{...p,id:'scene-director'}]},{...M.empty(),prompts:[p,p]},{...M.empty(),prompts:[{...p,category:'bad'}]},{...M.empty(),prompts:[{...p,prompt:'x'.repeat(12001)}]}])assert.throws(()=>M.validate(input));
+ for(const input of [{...M.empty(),version:99},{...M.empty(),prompts:[{...p,id:'scene-director'}]},{...M.empty(),prompts:[p,p]},{...M.empty(),prompts:[{...p,category:'bad'}]},{...M.empty(),prompts:[{...p,prompt:'x'.repeat(12001)}]}])assert.throws(()=>M.validate(input));
  assert.throws(()=>M.parse('x'.repeat(M.MAX_BYTES+1)));assert.throws(()=>M.parse('{'));
 });
