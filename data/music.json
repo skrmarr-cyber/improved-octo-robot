@@ -1,0 +1,74 @@
+[
+  {
+    "id": "suno-style",
+    "title": "Suno style and production",
+    "category": "music",
+    "tool": "Suno",
+    "tags": [
+      "style",
+      "arrangement",
+      "voice"
+    ],
+    "prompt": "Write a concise music-generation style prompt for {original song concept}. Specify genre, tempo range, groove, instruments, vocal register, accent, delivery, recording texture and arrangement dynamics. Prioritise a natural Australian male delivery if requested; avoid exaggerated cinematic narration. Describe musical characteristics rather than requesting a particular artist's voice. Return style and separate exclusion instructions."
+  },
+  {
+    "id": "lyric-polish",
+    "title": "Original lyric development",
+    "category": "music",
+    "tool": "Songwriting",
+    "tags": [
+      "lyrics",
+      "rhyme",
+      "story"
+    ],
+    "prompt": "Rewrite {user-owned draft} around {message}. Preserve the narrator's intended meaning, perspective, strongest lines and requested accent. Improve rhythmic phrasing, clarity, internal rhyme and chorus memorability. Do not invent personal events or factual allegations. Return complete lyrics with section markers and a concise note of material changes."
+  },
+  {
+    "id": "vocal-direction",
+    "title": "Vocal delivery map",
+    "category": "music",
+    "tool": "Suno / recording",
+    "tags": [
+      "voice",
+      "performance",
+      "accent"
+    ],
+    "prompt": "Create vocal direction for {lyrics and intended voice}. Mark conversational verses, emphasis, breaths, rhythmic phrasing, chorus energy, backing vocals and restrained transitions. Keep the singer's accent consistent and avoid melodramatic delivery unless requested. Provide a compact model prompt and practical notes for a human recording."
+  },
+  {
+    "id": "arrangement",
+    "title": "Song arrangement planner",
+    "category": "music",
+    "tool": "Music production",
+    "tags": [
+      "tempo",
+      "structure",
+      "instruments"
+    ],
+    "prompt": "Arrange {song idea} into a coherent structure at {tempo or range}. Specify bars, chord mood, groove, bass, percussion, instrumentation, energy progression and transitions. Offer a minimal version and a fuller version. Keep room for vocals; use original melodic ideas and identify any unknown key or tempo as a suggestion."
+  },
+  {
+    "id": "exclude-styles",
+    "title": "Music exclusions builder",
+    "category": "music",
+    "tool": "Suno",
+    "tags": [
+      "negative",
+      "prompt",
+      "style"
+    ],
+    "prompt": "Given {desired sound} and {unwanted characteristics}, create a short exclusion list that targets distracting production traits without contradicting the desired genre, vocal delivery or tempo. Separate must-avoid elements from optional preferences. Return a copy-ready exclusion string and a one-sentence explanation."
+  },
+  {
+    "id": "audio-review",
+    "title": "Audio revision checklist",
+    "category": "music",
+    "tool": "Audio editing",
+    "tags": [
+      "mix",
+      "master",
+      "review"
+    ],
+    "prompt": "Evaluate {audio observations or supplied audio} against {target}. Address vocal intelligibility, clipping, balance, timing, dynamics, noise, stereo image and transitions. Do not claim measurements without audio analysis. Prioritise actionable adjustments and describe what to listen for in the next mix."
+  }
+]

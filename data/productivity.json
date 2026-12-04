@@ -1,0 +1,72 @@
+[
+  {
+    "id": "report",
+    "title": "Blank support shift report",
+    "category": "productivity",
+    "tool": "ChatGPT / writing",
+    "tags": [
+      "report",
+      "template",
+      "privacy"
+    ],
+    "prompt": "Convert de-identified {shift notes} into a factual support report. Use headings: SHIFT REPORT; Date; Support Worker; Participant; Hours; Where was the shift held. Describe activities, prompting, independence, barriers and progress without inventing observations. End with Distance travelled; Any incidents (medical or behavioural); Any concerns; Any breakages. Use SW in body text. Keep identifiable health or participant details out of public repositories and unapproved tools."
+  },
+  {
+    "id": "email",
+    "title": "Professional correspondence",
+    "category": "productivity",
+    "tool": "ChatGPT / writing",
+    "tags": [
+      "email",
+      "communication"
+    ],
+    "prompt": "Rewrite {draft} for {audience} in clear, natural Australian English. Preserve the key facts, desired outcome and appropriate tone. Remove repetition and unnecessary escalation; distinguish requests from allegations. Return a subject and copy-ready message. Do not invent names, dates or commitments."
+  },
+  {
+    "id": "research",
+    "title": "AI tool opportunity scout",
+    "category": "productivity",
+    "tool": "Research assistants",
+    "tags": [
+      "research",
+      "tools",
+      "pricing"
+    ],
+    "prompt": "Research tools for {workflow}. Verify current features, free-tier limits, prices, licensing and supported platforms from official sources; date each check. Compare practical fit, setup effort, privacy and export limitations. Recommend a short trial plan and list unknowns. Do not invent pricing, links or revenue projections."
+  },
+  {
+    "id": "tasks",
+    "title": "Weekly project planner",
+    "category": "productivity",
+    "tool": "Productivity",
+    "tags": [
+      "planning",
+      "priorities"
+    ],
+    "prompt": "Turn {project list and constraints} into a realistic weekly plan. Identify deliverables, dependencies, quick wins and a small number of high-impact priorities. Break each priority into next actions with completion criteria. Reserve buffer time and state assumptions. Do not schedule external events without approval."
+  },
+  {
+    "id": "compliance",
+    "title": "Official compliance research",
+    "category": "productivity",
+    "tool": "Research assistants",
+    "tags": [
+      "compliance",
+      "ndis",
+      "official"
+    ],
+    "prompt": "Research {Australian disability support compliance question} using official government or NDIS guidance. Distinguish publication and effective dates, applicable jurisdiction and provider type. Summarise practical implications, exceptions, and sources. Flag uncertainties and recommend official or professional confirmation where needed. Do not use participant records."
+  },
+  {
+    "id": "workflow",
+    "title": "Reusable workflow builder",
+    "category": "productivity",
+    "tool": "Productivity / automation",
+    "tags": [
+      "automation",
+      "checklist",
+      "sop"
+    ],
+    "prompt": "Turn {recurring task} into a reusable standard operating procedure with inputs, step-by-step actions, checks, outputs, exception handling and review cadence. Identify which steps can be automated safely and which need human approval. Use placeholders instead of personal data or secrets. Return a compact checklist and success criteria."
+  }
+]

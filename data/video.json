@@ -1,0 +1,86 @@
+[
+  {
+    "id": "scene-director",
+    "title": "Photorealistic scene director",
+    "category": "video",
+    "tool": "Midjourney / video models",
+    "tags": [
+      "realism",
+      "camera",
+      "motion"
+    ],
+    "prompt": "Generate a {duration}-second {aspect ratio} shot of {subject} in {location}. Specify the opening frame, one primary action, natural body mechanics, camera position and movement, lighting, lens feel and final frame. Keep anatomy, wardrobe and background stable. Avoid sudden cuts, floating objects, exaggerated expressions, unwanted text and artificial skin. Return a ready-to-paste prompt and a short continuity checklist."
+  },
+  {
+    "id": "character-bible",
+    "title": "Character consistency bible",
+    "category": "video",
+    "tool": "Image and video generation",
+    "tags": [
+      "character",
+      "continuity",
+      "reference"
+    ],
+    "prompt": "Create a reusable character sheet from {description or authorised reference}. Record silhouette, facial features, hairstyle, wardrobe, signature props, personality, movement and invariant details. Separate fixed features from scene-specific changes. Produce a neutral reference prompt, a full-body prompt and a continuity checklist. Do not infer identity or sensitive traits from a photo."
+  },
+  {
+    "id": "short-form",
+    "title": "Viral short-form planner",
+    "category": "video",
+    "tool": "CapCut / video models",
+    "tags": [
+      "shorts",
+      "hook",
+      "editing"
+    ],
+    "prompt": "Plan an original {8–30}-second vertical video around {concept}. Start with the action or hook in the first second; no spoken introduction unless requested. Break the clip into time-coded beats with visual action, camera, audio cues and ending loop. Keep the concept achievable in one or two AI shots. Offer three alternate hooks without promising virality."
+  },
+  {
+    "id": "music-storyboard",
+    "title": "Music video storyboard",
+    "category": "video",
+    "tool": "InVideo / video editors",
+    "tags": [
+      "storyboard",
+      "music",
+      "visuals"
+    ],
+    "prompt": "Using {original lyrics or authorised audio description}, map the song into timestamped visual beats. For each beat provide scene, character, setting, emotion, camera, lighting, movement and continuity notes. Use {visual style}, {aspect ratio} and {palette}. Preserve the intended story; distinguish verified lyrics and inferred timings. Avoid unnecessary lip sync or text overlays."
+  },
+  {
+    "id": "motion",
+    "title": "Image-to-video motion",
+    "category": "video",
+    "tool": "Image-to-video tools",
+    "tags": [
+      "animation",
+      "camera",
+      "stability"
+    ],
+    "prompt": "Animate {starting image description} for {seconds}. Preserve framing, facial identity, clothing, geometry and lighting. Describe one main motion plus subtle secondary motion, camera behaviour, and final pose. No new objects, morphing, abrupt cuts or jitter. Return one concise model-ready prompt and optional exclusion terms if the tool supports them."
+  },
+  {
+    "id": "clip-editor",
+    "title": "Long video clipping brief",
+    "category": "video",
+    "tool": "CapCut / clipping tools",
+    "tags": [
+      "clips",
+      "captions",
+      "retention"
+    ],
+    "prompt": "From {transcript with timestamps}, identify standalone clips with a strong opening, clear context and satisfying payoff. For each give start/end timestamps from the supplied transcript, title, hook, caption text, suggested crop and edit notes. Flag uncertain timestamps rather than inventing them. Rank by clarity, usefulness and novelty; avoid misleading edits."
+  },
+  {
+    "id": "quality-review",
+    "title": "Video quality review",
+    "category": "video",
+    "tool": "Any video workflow",
+    "tags": [
+      "review",
+      "quality",
+      "continuity"
+    ],
+    "prompt": "Review {shot description or supplied footage} against {creative brief}. Check character identity, anatomy, temporal stability, action clarity, framing, lighting, audio sync and unwanted text. Separate observed problems from assumptions. Give the three most important fixes, a revised prompt, and pass/fail criteria for the next render."
+  }
+]
