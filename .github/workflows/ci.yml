@@ -17,4 +17,6 @@ jobs:
       - run: node --check public/personal.js
       - run: node --check public/workspace-model.js
       - run: node --check public/planner.js
+      - run: node --check public/handoff-model.js
+      - run: node --check public/handoff.js
       - run: npm test

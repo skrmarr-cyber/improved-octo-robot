@@ -40,3 +40,15 @@ The directory contains 12 descriptive starter entries in [data/tools.json](data/
 Four [starter workflows](data/workflows.json) cover music videos, short-form clips, original songs and application features. Duplicate a template or build a workflow with up to 50 ordered steps. Each step has a title, tool name, instructions and optional prompt reference. Mark steps complete, reset or duplicate checklists. These are manual production plans; no external service is called. Removing a linked personal prompt leaves a visible missing-reference indicator.
 
 Version 2 JSON backups include personal tools and workflows as well as the three earlier lists. Version 1 files migrate automatically with empty new lists. Import replaces all personal lists; export first if needed. Favourites remain separate. Existing browser data uses the same storage key.
+
+## Content Factory handoff (Phase 4)
+Use **Content Factory** in the navigation to combine a saved project, workflow, character profile and prompt into editable production notes. Copy the title, premise, scene notes or library notes into your separate content editor; review and save there manually. The selected prompt is reference text, not a generated script. A plain-text download is available for manual reference, not automatic import. Length checks prevent copying over-limit destination fields without silently truncating text. Workflow completion flags are displayed as notes only.
+
+To run both locally, keep the content editor on port 3000 and run Workspace on port 3001:
+
+```sh
+PORT=3001 npm start
+```
+PowerShell: `$env:PORT='3001'; npm start`. Open http://127.0.0.1:3001, then use the local editor launcher (default http://127.0.0.1:3000). Different origins keep browser storage separate. If using an existing Workspace origin with saved records, export a backup there first and restore at the new origin. Do not expose an unauthenticated editor or change its security settings. On remote/private deployments open the trusted editor URL yourself.
+
+The handoff is deliberately one-way, manual and browser-local. It does not call the editor API, read its database, transmit tokens, trigger AI generation or process video. No editor source code is bundled. Handoff drafts are not persisted; copy or download before refreshing. Use only authorised, non-sensitive material.
